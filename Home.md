@@ -1,1 +1,1 @@
-Welcome to the CameraView wiki!
+> **Szukałem słów, których jak zawsze nie było.**
