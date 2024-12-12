@@ -100,6 +100,12 @@ struct ContentView: View {
     var body: some View {
         (...)
         MCamera()
+            .setResolution(.hd4K3840x2160)
+            .setFrameRate(27)
+            .setLightMode(.on)
+            .setFlashMode(.auto)
+            .setZoomFactor(1.3)
+            .setCameraFilters([.init(name: "CISepiaTone")!])
             .startSession()
         (...)
     }
