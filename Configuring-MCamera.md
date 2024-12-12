@@ -38,22 +38,37 @@ There are numerous methods that can be used to modify the initial state of the c
     - Depending on the resolution of the camera and the current specifications of the device, there are some restrictions on the frame rate that can be set.
      If you set a frame rate that exceeds the camera's capabilities, the library will automatically set the closest possible value and show you which value has been set.
 
-- ``
+- `func setCameraExposureDuration(_ duration: CMTime) -> Self`
     - 
 
-- ``
+- `func setCameraTargetBias(_ targetBias: Float) -> Self`
     - 
 
-- ``
+- `func setCameraISO(_ iso: Float) -> Self`
     - 
 
-- ``
+- `func setCameraExposureMode(_ exposureMode: AVCaptureDevice.ExposureMode) -> Self`
     - 
 
-- ``
+- `func setCameraHDRMode(_ hdrMode: CameraHDRMode) -> Self`
     - 
 
-- ``
+- `func setCameraFilters(_ filters: [CIFilter]) -> Self`
+    - 
+
+- `func setMirrorOutput(_ shouldMirror: Bool) -> Self`
+    - 
+
+- `func setGridVisibility(_ shouldShowGrid: Bool) -> Self`
+    - 
+
+- `func setFocusImage(_ image: UIImage) -> Self`
+    - 
+
+- `func setFocusImageColor(_ color: UIColor) -> Self`
+    - 
+
+- `func setFocusImageSize(_ size: CGFloat) -> Self`
     - 
 
 
