@@ -59,6 +59,7 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
         }
     }
     ```
+Et voilà! We have just finished integrating `MCamera` into your application! In the following pages I'll show you how to personalize the user experience with `MijickCamera`.
 
 
 
