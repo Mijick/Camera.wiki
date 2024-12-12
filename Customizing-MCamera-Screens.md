@@ -1,4 +1,4 @@
-
+> **Dzisiejsze pokolenie ma mocne głowy i zimne serca.**
 
 ## Customizing MCamera Screens
 
