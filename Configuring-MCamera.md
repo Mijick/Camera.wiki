@@ -90,11 +90,11 @@ There are numerous methods that can be used to modify the initial state of the c
 
 - `func lockCameraInPortraitOrientation(_ appDelegate: MApplicationDelegate.Type) -> Self`
     - Locks the screen in portrait mode when the Camera Screen is active.
-    - For further information, see `How to block camera rotation` section of this page.
+    - For further information, see `Blocking camera rotation` section of this page.
 
 - `func setCloseMCameraAction(_ action: @escaping () -> ()) -> Self`
     - Indicates how the MCamera can be closed.
-    - For further information, see `How to close MCamera` section of this page.
+    - For further information, see `Closing MCamera` section of this page.
 
 - `func onImageCaptured(_ action: @escaping (UIImage, MCamera.Controller) -> ()) -> Self`
     - Defines action that is called when an image is captured.
@@ -105,7 +105,7 @@ There are numerous methods that can be used to modify the initial state of the c
     - The action is called immediately if **Captured Media Screen** is nil, otherwise after the user accepts the video.
 
 
-### Step-by-Step Guide
+### Using methods
 To call the selected method(s), simply add them to MCamera. Do not forget to insert `startSession()` at the end, otherwise the `MCamera` will not start!
 ```swift
 struct ContentView: View {
@@ -123,6 +123,11 @@ struct ContentView: View {
     }
 }
 ```
+
+### Blocking camera rotation
+
+
+### Closing MCamera
 
 
 ### See also
