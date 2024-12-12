@@ -39,37 +39,42 @@ There are numerous methods that can be used to modify the initial state of the c
      If you set a frame rate that exceeds the camera's capabilities, the library will automatically set the closest possible value and show you which value has been set.
 
 - `func setCameraExposureDuration(_ duration: CMTime) -> Self`
-    - ff
+    - Changes the initial camera exposure duration.
+    - If the exposure duration is out of bounds, it will be set to the closest available value.
 
 - `func setCameraTargetBias(_ targetBias: Float) -> Self`
-    - ff
+    - Changes the initial camera target bias.
+    - If the target bias is out of bounds, it will be set to the closest available value.
 
 - `func setCameraISO(_ iso: Float) -> Self`
-    - ff
+    - Changes the initial camera ISO.
+    - If the ISO is out of bounds, it will be set to the closest available value.
 
 - `func setCameraExposureMode(_ exposureMode: AVCaptureDevice.ExposureMode) -> Self`
-    - ff
+    - Changes the initial camera exposure mode.
+    - If the exposure mode is not supported, the exposure mode will not be changed.
 
 - `func setCameraHDRMode(_ hdrMode: CameraHDRMode) -> Self`
-    - ff
+    - Changes the initial camera HDR mode.
 
 - `func setCameraFilters(_ filters: [CIFilter]) -> Self`
-    - ff
+    - Changes the initial camera filters.
+    - Setting multiple filters simultaneously can affect the performance of the camera.
 
 - `func setMirrorOutput(_ shouldMirror: Bool) -> Self`
-    - ff
+    - Changes the initial mirror output setting.
 
 - `func setGridVisibility(_ shouldShowGrid: Bool) -> Self`
-    - ff
+    - Changes the initial grid visibility setting.
 
 - `func setFocusImage(_ image: UIImage) -> Self`
-    - ff
+    - Changes the shape of the focus indicator visible when touching anywhere on the camera screen.
 
 - `func setFocusImageColor(_ color: UIColor) -> Self`
-    - ff
+    - Changes the color of the focus indicator visible when touching anywhere on the camera screen.
 
 - `func setFocusImageSize(_ size: CGFloat) -> Self`
-    - ff
+    - Changes the size of the focus indicator visible when touching anywhere on the camera.
 
 - `func setCameraScreen(_ builder: @escaping CameraScreenBuilder) -> Self`
     - ff
