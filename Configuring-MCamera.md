@@ -20,10 +20,12 @@ There are numerous methods that can be used to modify the initial state of the c
 - `func setFlashMode(_ flashMode: CameraFlashMode) -> Self`
     - Changes the initial camera flash mode.
     - If the selected flash mode is not available, the flash mode will not be changed.
-- ``
-    - 
-- ``
-    - 
+- `func setLightMode(_ lightMode: CameraLightMode) -> Self`
+    - Changes the initial light (torch / flashlight) mode.
+    - If the selected light mode is not available, the light mode will not be changed.
+- `func setResolution(_ resolution: AVCaptureSession.Preset) -> Self`
+    - Changes the initial camera resolution.
+    - Changing the resolution may affect the maximum frame rate that can be set.
 - ``
     - 
 - ``
