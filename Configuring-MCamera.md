@@ -14,6 +14,12 @@ There are numerous methods that can be used to modify the initial state of the c
 - `func setAudioAvailability(_ isAvailable: Bool) -> Self`
     - Definies whether the audio source is available.
     - If disabled, the camera will not record audio, and will not ask for permission to access the microphone.
+- `func setZoomFactor(_ zoomFactor: CGFloat) -> Self`
+    - Changes the initial camera zoom level.
+    - If the zoom factor is out of bounds, it will be set to the closest available value.
+- `func setFlashMode(_ flashMode: CameraFlashMode) -> Self`
+    - Changes the initial camera flash mode.
+    - If the selected flash mode is not available, the flash mode will not be changed.
 
 
 ### Step-by-Step Guide
