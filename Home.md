@@ -5,6 +5,9 @@
 ## Getting Started
 1. [Requirements](Requirements)
 2. [Installation](Installation)
+3. [Integrating MCamera](Integration)
+4. [Configuring MCamera](Configuring-MCamera)
+5. [Customising MCamera Screens](Customizing-MCamera-Screens)
 
 ## Communication
 > [!Important]
