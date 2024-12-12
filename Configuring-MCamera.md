@@ -95,6 +95,9 @@ There are numerous methods that can be used to modify the initial state of the c
 
 ### Step-by-Step Guide
 To call the selected method(s), simply add them to MCamera. Do not forget to insert `startSession()` at the end, otherwise the `MCamera` will not start!
+```swift
+
+```
 
 
 ### See also
