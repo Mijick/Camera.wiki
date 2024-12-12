@@ -12,6 +12,9 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
 
 
 ## Integrating MCamera
+1. 
+2. 
+3. 
 
 
 
