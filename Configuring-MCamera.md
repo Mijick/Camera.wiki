@@ -77,7 +77,7 @@ There are numerous methods that can be used to modify the initial state of the c
     - Changes the size of the focus indicator visible when touching anywhere on the camera.
 
 - `func setCameraScreen(_ builder: @escaping CameraScreenBuilder) -> Self`
-    - ff
+    - Changes the camera screen to a selected one. For more informations, see [Customising MCamera Screens](Customizing-MCamera-Screens) page.
 
 - `func setCapturedMediaScreen(_ builder: CapturedMediaScreenBuilder?) -> Self`
     - ff
