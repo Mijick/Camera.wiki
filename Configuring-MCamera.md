@@ -126,24 +126,24 @@ struct ContentView: View {
 
 ### Blocking camera rotation
 Blocking the camera from rotating is quite simple; create an AppDelegate that conforms to `MApplicationDelegate`, place it in the `@main struct` of your app, and you're done!
- ```swift
- @main struct App_Main: App {
+```swift
+@main struct App_Main: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
 
     var body: some Scene {
         WindowGroup(content: ContentView.init)
     }
- }
+}
 
 // MARK: App Delegate
- class AppDelegate: NSObject, MApplicationDelegate {
+class AppDelegate: NSObject, MApplicationDelegate {
     static var orientationLock = UIInterfaceOrientationMask.all
 
     func application(_ application: UIApplication, supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask { AppDelegate.orientationLock }
- }
+}
 
 // MARK: Content View
- struct ContentView: View {
+struct ContentView: View {
     var body: some View {
         MCamera()
             .lockCameraInPortraitOrientation(AppDelegate.self)
@@ -151,8 +151,8 @@ Blocking the camera from rotating is quite simple; create an AppDelegate that co
             // MUST BE CALLED!
             .startSession()
     }
- }
- ```
+}
+```
 
 
 ### Closing MCamera
