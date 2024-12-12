@@ -156,6 +156,26 @@ struct ContentView: View {
 
 
 ### Closing MCamera
+```swift
+struct ContentView: View {
+    @State private var isSheetPresented: Bool = false
+
+
+    var body: some View {
+        Button(action: { isSheetPresented = true }) {
+            Text("Click me!")
+        }
+        .fullScreenCover(isPresented: $isSheetPresented) {
+            MCamera()
+                .setResolution(.hd1920x1080)
+                .setCloseMCameraAction { isSheetPresented = false }
+
+                // MUST BE CALLED!
+                .startSession()
+        }
+    }
+}
+```
 
 
 ### See also
