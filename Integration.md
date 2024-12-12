@@ -63,6 +63,5 @@ Et voilà! We have just finished integrating `MCamera` into your application! In
 
 
 ### See also
-- [Integrating MCamera](Integration)
 - [Configuring MCamera](Configuring-MCamera)
 - [Customising MCamera Screens](Customizing-MCamera-Screens)
