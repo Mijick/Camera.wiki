@@ -15,22 +15,16 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
 1. The first step is to place the `MCamera` in the contents of the view (or subview)<br><br>
     ```swift
     struct ContentView: View {
-        (...)
-
         var body: some View {
             (...)
             MCamera()
             (...)
         }
-
-        (...)
     }
     ```
 2. Now we'll declare the actions that will be called after user captures video and image<br><br>
     ```swift
     struct ContentView: View {
-        (...)
-
         var body: some View {
             (...)
             MCamera()
@@ -44,8 +38,6 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
                 }
             (...)
         }
-
-        (...)
     }
     ```
 3. 
