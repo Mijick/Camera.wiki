@@ -12,7 +12,7 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
 
 
 ## Integrating MCamera
-1. The first step is to place the `MCamera` in the contents of the view (or subview)<br><br>
+1. The first step is to place the `MCamera` in the contents of the view (or subview)<br>
     ```swift
     struct ContentView: View {
         (...)
@@ -26,7 +26,7 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
         (...)
     }
     ```
-2. Now we'll declare the actions that will be called after user captures video and image<br><br>
+2. Now we'll declare the actions that will be called after user captures video and image<br>
     ```swift
     struct ContentView: View {
         (...)
