@@ -81,24 +81,28 @@ There are numerous methods that can be used to modify the initial state of the c
     - See [Customising MCamera Screens](Customizing-MCamera-Screens) page for more information.
 
 - `func setCapturedMediaScreen(_ builder: CapturedMediaScreenBuilder?) -> Self`
-    - ff
+    - Changes the captured media screen to a selected one.
     - See [Customising MCamera Screens](Customizing-MCamera-Screens) page for more information.
 
 - `func setErrorScreen(_ builder: @escaping ErrorScreenBuilder) -> Self`
-    - ff
+    - Changes the error screen to a selected one.
     - See [Customising MCamera Screens](Customizing-MCamera-Screens) page for more information.
 
 - `func lockCameraInPortraitOrientation(_ appDelegate: MApplicationDelegate.Type) -> Self`
-    - ff
+    - Locks the screen in portrait mode when the Camera Screen is active.
+    - For further information, see `How to block camera rotation` section of this page.
 
 - `func setCloseMCameraAction(_ action: @escaping () -> ()) -> Self`
-    - ff
+    - Indicates how the MCamera can be closed.
+    - For further information, see `How to close MCamera` section of this page.
 
 - `func onImageCaptured(_ action: @escaping (UIImage, MCamera.Controller) -> ()) -> Self`
-    - ff
+    - Defines action that is called when an image is captured.
+    - The action is called immediately if **Captured Media Screen** is nil, otherwise after the user accepts the photo.
 
 - `func onVideoCaptured(_ action: @escaping (URL, MCamera.Controller) -> ()) -> Self`
-    - ff
+    - Defines action that is called when a video is captured.
+    - The action is called immediately if **Captured Media Screen** is nil, otherwise after the user accepts the video.
 
 
 ### Step-by-Step Guide
