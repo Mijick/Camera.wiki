@@ -156,6 +156,7 @@ struct ContentView: View {
 
 
 ### Closing MCamera
+The `setCloseMCameraAction()` function defines an action that closes the MCamera. In the default Camera Screen configuration, this is used to handle the Close button.
 ```swift
 struct ContentView: View {
     @State private var isSheetPresented: Bool = false
