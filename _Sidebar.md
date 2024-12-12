@@ -1,6 +1,9 @@
 ### Getting Started
 - [Requirements](Requirements)
 - [Installation](Installation)
+- [Integrating MCamera with your application](Integration)
+- [Configuring MCamera](Configuring-MCamera)
+- [Customising MCamera screens](Customizing-MCamera-Screens)
 
 ### Information
 - [Migration Guides](Migration-Guides)
