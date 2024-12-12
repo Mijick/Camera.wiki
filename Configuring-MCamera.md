@@ -20,6 +20,24 @@ There are numerous methods that can be used to modify the initial state of the c
 - `func setFlashMode(_ flashMode: CameraFlashMode) -> Self`
     - Changes the initial camera flash mode.
     - If the selected flash mode is not available, the flash mode will not be changed.
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
+- ``
+    - 
 
 
 ### Step-by-Step Guide
