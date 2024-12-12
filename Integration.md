@@ -40,7 +40,25 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
         }
     }
     ```
-3. 
+3. The only thing left to do is to start the camera session
+    ```swift
+    struct ContentView: View {
+        var body: some View {
+            (...)
+            MCamera()
+                .onImageCaptured { image, controller in
+                    saveImageInGallery(image)
+                    controller.reopenCameraScreen()
+                }
+                .onVideoCaptured { videoURL, controller in
+                    saveVideoInGallery(videoURL)
+                    controller.reopenCameraScreen()
+                }
+                .startSession()
+            (...)
+        }
+    }
+    ```
 
 
 
