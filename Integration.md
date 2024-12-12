@@ -7,3 +7,5 @@ This page is an introduction to the integration of `MijickCamera` into your appl
 - `ErrorScreen`, which is shown when the user denies any of the required permissions,
 - `CapturedMediaScreen`, which is presented when the user captures either an image or video (can be disabled),
 - `CameraScreen`, which contains all of the camera controls that the user can interact with to adjust and capture images or video.
+
+We shall discuss all the methods and ways of customizing `MCamera` in the following pages (you can find links to them at the bottom of this page), but for now I'd like to introduce you to the simplest way of implementing `MCamera` in your application.
