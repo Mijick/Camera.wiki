@@ -1,6 +1,6 @@
 ![](https://github.com/Mijick/Assets/raw/main/Camera/hero.png)
 
-> **Szukałem słów, których jak zawsze nie było.**
+> **Wielka poezja, będąc wielką i będąc poezją, nie może nie zachwycać nas, a więc zachwyca.**
 
 ## Getting Started
 1. [Requirements](Requirements)
