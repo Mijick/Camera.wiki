@@ -4,6 +4,7 @@
 - [Integrating MCamera](Integration)
 - [Configuring MCamera](Configuring-MCamera)
 - [Customising MCamera Screens](Customizing-MCamera-Screens)
+- [Demo Project](https://link.mijick.com/camera-demo) ↗
 
 ### Information
 - [Migration Guides](Migration-Guides)
