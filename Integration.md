@@ -3,4 +3,4 @@
 ## Introduction
 This page is an introduction to the integration of `MijickCamera` into your application. All code examples presented in this wiki are based on iOS and omit trivial things that might distract you from the core of the topic. However, it should not be too difficult to adapt this code into a working version. 
 
-`MCamera` is a view object
+`MCamera` is a view object that contains three screens that are displayed in relation to the state of the camera:
