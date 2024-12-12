@@ -8,6 +8,10 @@
 
 ### Information
 - [Migration Guides](Migration-Guides)
+- [Roadmap](https://link.mijick.com/camera-roadmap) ↗
+- [Issues](https://github.com/Mijick/Camera/issues) ↗
+- [Contribution Guidelines](https://link.mijick.com/camera-contribution-guidelines) ↗
+- [License](https://github.com/Mijick/Camera/blob/main/LICENSE) ↗
 
 ### More Resources
 - [Become a Sponsor](https://link.mijick.com/buymeacoffee) ↗
