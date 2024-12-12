@@ -96,22 +96,14 @@ There are numerous methods that can be used to modify the initial state of the c
 ### Step-by-Step Guide
 To call the selected method(s), simply add them to MCamera. Do not forget to insert `startSession()` at the end, otherwise the `MCamera` will not start!
 ```swift
-    struct ContentView: View {
-        var body: some View {
-            (...)
-            MCamera()
-                .onImageCaptured { image, controller in
-                    saveImageInGallery(image)
-                    controller.reopenCameraScreen()
-                }
-                .onVideoCaptured { videoURL, controller in
-                    saveVideoInGallery(videoURL)
-                    controller.reopenCameraScreen()
-                }
-                .startSession()
-            (...)
-        }
+struct ContentView: View {
+    var body: some View {
+        (...)
+        MCamera()
+            .startSession()
+        (...)
     }
+}
 ```
 
 
