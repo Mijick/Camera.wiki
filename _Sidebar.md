@@ -3,7 +3,7 @@
 - [Installation](Installation)
 - [Integrating MCamera](Integration)
 - [Configuring MCamera](Configuring-MCamera)
-- [Customising MCamera screens](Customizing-MCamera-Screens)
+- [Customising MCamera Screens](Customizing-MCamera-Screens)
 
 ### Information
 - [Migration Guides](Migration-Guides)
