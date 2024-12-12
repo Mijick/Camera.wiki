@@ -39,37 +39,58 @@ There are numerous methods that can be used to modify the initial state of the c
      If you set a frame rate that exceeds the camera's capabilities, the library will automatically set the closest possible value and show you which value has been set.
 
 - `func setCameraExposureDuration(_ duration: CMTime) -> Self`
-    - 
+    - ff
 
 - `func setCameraTargetBias(_ targetBias: Float) -> Self`
-    - 
+    - ff
 
 - `func setCameraISO(_ iso: Float) -> Self`
-    - 
+    - ff
 
 - `func setCameraExposureMode(_ exposureMode: AVCaptureDevice.ExposureMode) -> Self`
-    - 
+    - ff
 
 - `func setCameraHDRMode(_ hdrMode: CameraHDRMode) -> Self`
-    - 
+    - ff
 
 - `func setCameraFilters(_ filters: [CIFilter]) -> Self`
-    - 
+    - ff
 
 - `func setMirrorOutput(_ shouldMirror: Bool) -> Self`
-    - 
+    - ff
 
 - `func setGridVisibility(_ shouldShowGrid: Bool) -> Self`
-    - 
+    - ff
 
 - `func setFocusImage(_ image: UIImage) -> Self`
-    - 
+    - ff
 
 - `func setFocusImageColor(_ color: UIColor) -> Self`
-    - 
+    - ff
 
 - `func setFocusImageSize(_ size: CGFloat) -> Self`
-    - 
+    - ff
+
+- `func setCameraScreen(_ builder: @escaping CameraScreenBuilder) -> Self`
+    - ff
+
+- `func setCapturedMediaScreen(_ builder: CapturedMediaScreenBuilder?) -> Self`
+    - ff
+
+- `func setErrorScreen(_ builder: @escaping ErrorScreenBuilder) -> Self`
+    - ff
+
+- `func lockCameraInPortraitOrientation(_ appDelegate: MApplicationDelegate.Type) -> Self`
+    - ff
+
+- `func setCloseMCameraAction(_ action: @escaping () -> ()) -> Self`
+    - ff
+
+- `func onImageCaptured(_ action: @escaping (UIImage, MCamera.Controller) -> ()) -> Self`
+    - ff
+
+- `func onVideoCaptured(_ action: @escaping (URL, MCamera.Controller) -> ()) -> Self`
+    - ff
 
 
 ### Step-by-Step Guide
