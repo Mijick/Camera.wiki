@@ -40,7 +40,7 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
         }
     }
     ```
-3. The only thing left to do is to start the camera session
+3. The only thing left to do is to start the camera session<br><br>
     ```swift
     struct ContentView: View {
         var body: some View {
