@@ -26,7 +26,7 @@ We shall discuss all the methods and ways of customizing `MCamera` in the follow
         (...)
     }
     ```
-2. Now we'll declare the actions that will be called after user captures video and image<br>
+2. Now we'll declare the actions that will be called after user captures video and image<br><br>
     ```swift
     struct ContentView: View {
         (...)
