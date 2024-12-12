@@ -125,7 +125,7 @@ struct ContentView: View {
 ```
 
 ### Blocking camera rotation
-Blocking the camera from rotating is quite simple; create an AppDelegate that conforms to `MApplicationDelegate`, place it in the `@main struct` of your app, and you're done!<br><br>
+Blocking the camera from rotating is quite simple; create an AppDelegate that conforms to `MApplicationDelegate`, place it in the `@main struct` of your app, and you're done!
  ```swift
  @main struct App_Main: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
