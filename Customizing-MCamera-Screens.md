@@ -19,6 +19,10 @@ By definition, it's a screen that displays an error message when one or more cam
 The default screen can be replaced by creating a structure conforming to `MCameraErrorScreen` and setting it as the error screen during `MCamera` initialization. 
 
 ### Step-By-Step Guide
+1. Create a struct conforming to `MCameraErrorScreen`<br><br>
+    ```swift
+
+    ```
 
 
 
