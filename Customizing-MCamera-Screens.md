@@ -122,7 +122,32 @@ A screen that displays the camera view and manages camera actions. It contains m
 ### Step-By-Step Guide
 1. Create a struct conforming to `MCameraScreen`<br><br>
     ```swift
+    struct CustomCameraScreen: MCameraScreen {
+        @ObservedObject var cameraManager: CameraManager
+        let namespace: Namespace.ID
+        let closeMCameraAction: () -> ()
 
+
+        var body: some View {
+            VStack(spacing: 0) {
+                createNavigationBar()
+                createCameraOutputView()
+                createCaptureButton()
+            }
+        }
+    }
+    private extension CustomCameraScreen {
+        func createNavigationBar() -> some View {
+            Text("This is a Custom Camera View")
+                .padding(.top, 12)
+                .padding(.bottom, 12)
+        }
+        func createCaptureButton() -> some View {
+            Button(action: captureOutput) { Text("Click to capture") }
+                .padding(.top, 12)
+                .padding(.bottom, 12)
+        }
+    }
     ```
 2. Pass the newly created screen as an argument during `MCamera` initialization<br><br>
     ```swift
