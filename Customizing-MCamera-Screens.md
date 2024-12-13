@@ -120,6 +120,14 @@ In a nutshell, it's a screen that displays the captured media. The default scree
 A screen that displays the camera view and manages camera actions. It contains many methods that allow you to easily create a screen that suits your needs. The default screen can be replaced by creating a structure conforming to `MCameraScreen` and setting it as the captured media screen during `MCamera` initialization.
 
 ### Step-By-Step Guide
+1. Create a struct conforming to `MCameraScreen`<br><br>
+    ```swift
+
+    ```
+2. Pass the newly created screen as an argument during `MCamera` initialization<br><br>
+    ```swift
+
+    ```
 
 ### `MCameraScreen` Available Methods
 
