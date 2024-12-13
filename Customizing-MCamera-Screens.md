@@ -16,7 +16,9 @@ On this page, we are going to learn how to create your own `MCamera' screen(s) a
 
 ### Overview
 By definition, it's a screen that displays an error message when one or more camera permissions are denied by the user. 
-The default screen can be replaced by creating a structure conforming to `McameraErrorScreen` and setting it as the error screen during `MCamera` initialization. 
+The default screen can be replaced by creating a structure conforming to `MCameraErrorScreen` and setting it as the error screen during `MCamera` initialization. 
+
+### Step-By-Step Guide
 
 
 
