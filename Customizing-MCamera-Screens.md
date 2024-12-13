@@ -9,6 +9,10 @@
 - `CapturedMediaScreen`, which is presented when the user captures either an image or video (can be disabled),
 - `CameraScreen`, which contains all of the camera controls that the user can interact with to adjust and capture images or video.
 
+On this page, we are going to learn how to create your own `MCamera' screen(s) and what methods you can use to make this process as easy as possible for you. For this reason, this page is divided into three separate sections that cover this topic and provide a code example to help you easily get started with customizing your own camera screens.
+
+
+## `MErrorScreen`
 
 
 
