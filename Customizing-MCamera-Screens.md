@@ -198,20 +198,34 @@ A screen that displays the camera view and manages camera actions. It contains m
     - Changing the resolution may affect the maximum frame rate that can be set.
     - If the frame rate is out of bounds, it will be set to the closest available value.
 
-- ff
-    - ff
+- `func setExposureDuration(_ exposureDuration: CMTime) throws`
+    - Set the camera exposure duration.
+    - If the exposure duration is out of bounds, it will be set to the closest available value.
 
-- ff
-    - ff
+- `func setExposureTargetBias(_ exposureTargetBias: Float) throws`
+    - Set the camera exposure target bias.
+    - If the target bias is out of bounds, it will be set to the closest available value.
 
-- ff
-    - ff
+- `func setISO(_ iso: Float) throws`
+    - Set the camera ISO.
+    - If the ISO is out of bounds, it will be set to the closest available value.
 
-- ff
-    - ff
+- `func setExposureMode(_ exposureMode: AVCaptureDevice.ExposureMode) throws`
+    - Set the camera exposure mode.
+    - If the exposure mode is not supported, the exposure mode will not be changed.
 
-- ff
-    - ff
+- `func setHDRMode(_ hdrMode: CameraHDRMode) throws`
+    - Set the camera HDR mode.
+
+- `func setCameraFilters(_ filters: [CIFilter])`
+    - Set the camera filters to be applied to the camera output.
+    - Setting multiple filters simultaneously can affect the performance of the camera.
+
+- `func setMirrorOutput(_ shouldMirror: Bool)`
+    - Set whether the camera output should be mirrored.
+
+- `func setGridVisibility(_ shouldShowGrid: Bool)`
+    - Set whether the camera grid should be visible.
 
 
 ### See also
