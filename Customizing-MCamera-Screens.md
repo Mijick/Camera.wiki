@@ -20,7 +20,7 @@ The default screen can be replaced by creating a structure conforming to `MCamer
 
 ### Available Methods
 - `openAppSettings()`
-    - ff
+    - A method that when triggered, the user will open the application settings.
 
 ### Step-By-Step Guide
 1. Create a struct conforming to `MCameraErrorScreen`<br><br>
