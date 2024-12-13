@@ -102,7 +102,15 @@ In a nutshell, it's a screen that displays the captured media. The default scree
     ```
 2. Pass the newly created screen as an argument during `MCamera` initialization<br><br>
     ```swift
-    
+    struct ContentView: View {
+        var body: some View {
+            MCamera()
+                .setCapturedMediaScreen(CustomCapturedMediaScreen.init)
+
+                // MUST BE CALLED!
+                .startSession()
+        }
+    }
     ```
 
 
