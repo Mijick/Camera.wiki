@@ -151,7 +151,15 @@ A screen that displays the camera view and manages camera actions. It contains m
     ```
 2. Pass the newly created screen as an argument during `MCamera` initialization<br><br>
     ```swift
+    struct ContentView: View {
+        var body: some View {
+            MCamera()
+                .setCameraScreen(CustomCameraErrorScreen.init)
 
+                // MUST BE CALLED!
+                .startSession()
+        }
+    }
     ```
 
 ### `MCameraScreen` Available Methods
