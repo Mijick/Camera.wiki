@@ -56,6 +56,13 @@ In a nutshell, it's a screen that displays the captured media. The default scree
 
 ### Step-By-Step Guide
 1. Create a struct conforming to `MCapturedMediaScreen`<br><br>
+    ```swift
+    
+    ```
+2. Pass the newly created screen as an argument during `MCamera` initialization<br><br>
+    ```swift
+    
+    ```
 
 
 ## `MCameraScreen`
