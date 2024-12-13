@@ -51,7 +51,18 @@ The default screen can be replaced by creating a structure conforming to `MCamer
 
 ## `MCapturedMediaScreen`
 
+### Overview
+
+### Step-By-Step Guide
+
+
 ## `MCameraScreen`
+
+### Overview
+
+### Step-By-Step Guide
+
+### `MCameraScreen ` Available Methods
 
 
 
