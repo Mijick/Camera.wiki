@@ -229,6 +229,26 @@ A screen that displays the camera view and manages camera actions. It contains m
 
 
 ### `MCameraScreen` Available Attributes
+- `var cameraOutputType: CameraOutputType`
+- `var cameraPosition: CameraPosition`
+- `var zoomFactor: CGFloat`
+- `var flashMode: CameraFlashMode`
+- `var lightMode: CameraLightMode`
+- `var resolution: AVCaptureSession.Preset`
+- `var frameRate: Int32`
+- `var exposureDuration: CMTime`
+- `var exposureTargetBias: Float`
+- `var iso: Float`
+- `var exposureMode: AVCaptureDevice.ExposureMode`
+- `var hdrMode: CameraHDRMode`
+- `var cameraFilters: [CIFilter]`
+- `var isOutputMirrored: Bool`
+- `var isGridVisible: Bool`
+- ``
+- ``
+- ``
+- ``
+- ``
 
 
 ### See also
