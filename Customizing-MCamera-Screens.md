@@ -45,7 +45,7 @@ The default screen can be replaced by creating a structure conforming to `MCamer
     ```
 
 ### `MCameraErrorScreen` Available Methods
-- `openAppSettings()`
+- `func openAppSettings()`
     - A method that when triggered, the user will open the application settings.
 
 
@@ -163,11 +163,12 @@ A screen that displays the camera view and manages camera actions. It contains m
     ```
 
 ### `MCameraScreen` Available Methods
-- ff
-    - ff
+- `func createCameraOutputView() -> some View`
+    - View that displays the camera output.
 
-- ff
-    - ff
+- `func captureOutput()`
+    - Capture the current camera output.
+    - The output type depends on what `cameraOutputType` is set to.
 
 - ff
     - ff
