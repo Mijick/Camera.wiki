@@ -228,6 +228,9 @@ A screen that displays the camera view and manages camera actions. It contains m
     - Set whether the camera grid should be visible.
 
 
+### `MCameraScreen` Available Attributes
+
+
 ### See also
 - [Integrating MCamera](Integration)
 - [Configuring MCamera](Configuring-MCamera)
