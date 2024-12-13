@@ -170,11 +170,12 @@ A screen that displays the camera view and manages camera actions. It contains m
     - Capture the current camera output.
     - The output type depends on what `cameraOutputType` is set to.
 
-- ff
-    - ff
+- `func setOutputType(_ outputType: CameraOutputType)`
+    - Set the output type of the camera.
 
-- ff
-    - ff
+- `func setCameraPosition(_ cameraPosition: CameraPosition) async throws`
+    - Set the camera position.
+    - If the selected camera position is not available, the camera will not be changed.
 
 - ff
     - ff
