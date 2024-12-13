@@ -244,11 +244,12 @@ A screen that displays the camera view and manages camera actions. It contains m
 - `var cameraFilters: [CIFilter]`
 - `var isOutputMirrored: Bool`
 - `var isGridVisible: Bool`
-- ``
-- ``
-- ``
-- ``
-- ``
+- `var hasFlash: Bool`
+- `var hasLight: Bool`
+- `var recordingTime: MTime`
+- `var isRecording: Bool`
+- `var isOrientationLocked: Bool`
+- `var deviceOrientation: AVCaptureVideoOrientation`
 
 
 ### See also
