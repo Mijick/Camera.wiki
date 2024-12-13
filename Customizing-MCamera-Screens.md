@@ -18,10 +18,6 @@ On this page, we are going to learn how to create your own `MCamera' screen(s) a
 By definition, it's a screen that displays an error message when one or more camera permissions are denied by the user. 
 The default screen can be replaced by creating a structure conforming to `MCameraErrorScreen` and setting it as the error screen during `MCamera` initialization. 
 
-### Available Methods
-- `openAppSettings()`
-    - A method that when triggered, the user will open the application settings.
-
 ### Step-By-Step Guide
 1. Create a struct conforming to `MCameraErrorScreen`<br><br>
     ```swift
@@ -48,6 +44,9 @@ The default screen can be replaced by creating a structure conforming to `MCamer
     }
     ```
 
+### `MCameraErrorScreen` Available Methods
+- `openAppSettings()`
+    - A method that when triggered, the user will open the application settings.
 
 
 ## `MCapturedMediaScreen`
