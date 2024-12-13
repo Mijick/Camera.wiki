@@ -185,7 +185,7 @@ A screen that displays the camera view and manages camera actions. It contains m
     - Set the flash mode of the camera.
     - If the selected flash mode is not available, the flash mode will not be changed.
 
-- func setLightMode(_ lightMode: CameraLightMode) throws
+- `func setLightMode(_ lightMode: CameraLightMode) throws`
     - Set the light mode of the camera.
     - If the selected light mode is not available, the light mode will not be changed.
 
