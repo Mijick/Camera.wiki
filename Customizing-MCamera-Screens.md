@@ -177,20 +177,26 @@ A screen that displays the camera view and manages camera actions. It contains m
     - Set the camera position.
     - If the selected camera position is not available, the camera will not be changed.
 
-- ff
-    - ff
+- `func setZoomFactor(_ zoomFactor: CGFloat) throws`
+    - Set the zoom factor of the camera.
+    - If the zoom factor is out of bounds, it will be set to the closest available value.
 
-- ff
-    - ff
+- `func setFlashMode(_ flashMode: CameraFlashMode)`
+    - Set the flash mode of the camera.
+    - If the selected flash mode is not available, the flash mode will not be changed.
 
-- ff
-    - ff
+- func setLightMode(_ lightMode: CameraLightMode) throws
+    - Set the light mode of the camera.
+    - If the selected light mode is not available, the light mode will not be changed.
 
-- ff
-    - ff
+- `func setResolution(_ resolution: AVCaptureSession.Preset)`
+    - Set the camera resolution.
+    - Changing the resolution may affect the maximum frame rate that can be set.
 
-- ff
-    - ff
+- `func setFrameRate(_ frameRate: Int32) throws`
+    - Set the camera frame rate.
+    - Changing the resolution may affect the maximum frame rate that can be set.
+    - If the frame rate is out of bounds, it will be set to the closest available value.
 
 - ff
     - ff
