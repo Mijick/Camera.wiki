@@ -52,7 +52,7 @@ The default screen can be replaced by creating a structure conforming to `MCamer
 ## `MCapturedMediaScreen`
 
 ### Overview
-In a nutshell, it's a screen that displays the captured media. The default screen can be replaced by creating a structure conforming to `MCapturedMediaScreen` and setting it as the captured media screen during MCamera initialization. It's also possible to disable this screen by calling the `setCapturedMediaScreen' method with a nil value.
+In a nutshell, it's a screen that displays the captured media. The default screen can be replaced by creating a structure conforming to `MCapturedMediaScreen` and setting it as the captured media screen during `MCamera` initialization. It's also possible to disable this screen by calling the `setCapturedMediaScreen' method with a nil value.
 
 ### Step-By-Step Guide
 
