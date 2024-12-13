@@ -35,7 +35,18 @@ The default screen can be replaced by creating a structure conforming to `MCamer
         }
     }
     ```
+2. Pass the newly created screen as an argument during `MCamera` initialization<br><br>
+    ```swift
+    struct ContentView: View {
+        var body: some View {
+            MCamera()
+                .setErrorScreen(CustomCameraErrorScreen.init)
 
+                // MUST BE CALLED!
+                .startSession()
+        }
+    }
+    ```
 
 
 
