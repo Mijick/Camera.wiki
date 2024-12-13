@@ -62,7 +62,7 @@ The default screen can be replaced by creating a structure conforming to `MCamer
 
 ### Step-By-Step Guide
 
-### `MCameraScreen ` Available Methods
+### `MCameraScreen` Available Methods
 
 
 
