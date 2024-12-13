@@ -21,7 +21,15 @@ The default screen can be replaced by creating a structure conforming to `MCamer
 ### Step-By-Step Guide
 1. Create a struct conforming to `MCameraErrorScreen`<br><br>
     ```swift
+    struct CustomCameraErrorScreen: MCameraErrorScreen {
+        let error: MCameraError
+        let closeMCameraAction: () -> ()
 
+
+        var body: some View {
+            Button(action: openAppSettings) { Text("Open Settings") }
+        }
+    }
     ```
 
 
