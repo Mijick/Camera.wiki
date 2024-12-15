@@ -7,7 +7,7 @@
 2. In the next page, specify the version resolving rule as "Up to Next Major" with `3.0.0` as its earliest version.
 3. After Xcode checking out the source and resolving the version, you can choose the `MijickCamera` framework and add it to your app target.
 
-![Screenshot](https://github.com/user-attachments/assets/910d5613-6003-41ae-95a3-85f50c01a55e)
+![Screenshot](https://github.com/user-attachments/assets/cd34eeda-e622-446e-baab-4de3184753c2)
 
 
 ### CocoaPods
