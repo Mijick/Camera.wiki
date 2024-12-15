@@ -1,3 +1,5 @@
+> **Tak, by nam się serce śmiało do ogromnych, wielkich rzeczy. A tu pospolitość skrzeczy...**
+
 ## Migration Guides
 
 ### 2.x.x -> 3.0.0
