@@ -13,7 +13,7 @@
 > [!Important]
 > The quickest way to contact us is to send a message on [Discord](https://link.mijick.com/discord).
 - Submit an [Issue](https://github.com/Mijick/Camera/issues/new/choose) if you found a bug or have a feature request.
-- If you would like to contribute, please refer to the [Contribution Guidelines](https://link.mijick.com/camera-contribution-guidelines).
+- If you would like to contribute, please refer to the [Contribution Guidelines](https://github.com/Mijick/Camera/blob/main/.github/CONTRIBUTING.md).
 - For the latest news about the library visit our [Discord Channel](https://link.mijick.com/discord) or [Linkedin Page](https://link.mijick.com/linkedin). 
 
 ## Migration Guide
